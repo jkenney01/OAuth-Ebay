@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>eBay OAuth Callback</title>
+</head>
+<body>
+  <h2>eBay OAuth Callback</h2>
+  <p>If you see a long URL with <code>?code=...</code> in the address bar, copy it and paste it into your Python script.</p>
+  <script>
+    // Optional: auto-extract the code
+    const params = new URLSearchParams(window.location.search);
+    if (params.has("code")) {
+      document.body.innerHTML += "<p><b>Auth Code:</b> " + params.get("code") + "</p>";
+    }
+  </script>
+</body>
+</html>
